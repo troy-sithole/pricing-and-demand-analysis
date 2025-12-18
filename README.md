@@ -45,9 +45,9 @@ pricing-and-demand-analysis/
 │   └── supermarket_sales.csv
 ├── notebooks/
 │   └── pricing_demand_analysis.ipynb
+├── .gitignore
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ## Author
